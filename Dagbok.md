@@ -4,3 +4,6 @@ Idag har jag lagt till alla mina gamla filer och laddat upp det till github. Jag
 Det var svårt att bygga om sidan så att friends blev till forum och sen även ta bort gamla saker för att få det nya att funka.
 ## Vad ska jag göra nästa gång?
 Nästa gång ska jag gräva ner mig mer i AJAX och försöka få grunden i chatt funktionen att funka.
+
+## 22/3
+Datorn har vart sönder så har inte kunnat göra så mycket
