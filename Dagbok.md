@@ -7,3 +7,11 @@ Nästa gång ska jag gräva ner mig mer i AJAX och försöka få grunden i chatt
 
 ## 22/3
 Datorn har vart sönder så har inte kunnat göra så mycket
+
+## 12/4
+## Vad har jag gjort?
+Idag har jag jobbat med att fixa chatt fönstret.
+## Vad var svårt? / Vad hade jag problem med?
+Det var svårt att fixa så att den som skriver och den man skriver meds meddelanden hamnar på olika sidor.
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag få så att det funkar att de hamnar på olika sidor.
