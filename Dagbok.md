@@ -15,3 +15,11 @@ Idag har jag jobbat med att fixa chatt fönstret.
 Det var svårt att fixa så att den som skriver och den man skriver meds meddelanden hamnar på olika sidor.
 ## Vad ska jag göra nästa gång?
 Nästa gång ska jag få så att det funkar att de hamnar på olika sidor.
+
+## 3/5
+## Vad har jag gjort?
+Jag har gjort extremt mycket saker sen jag dokumentera sist då jag var väldigt inne i arbetet så missade att dokumentera. Saker jag gjort är t.ex. gjort så att det man själv skriver hamnar på höger sida och det den/de andra skriver hamnar på vänster sida. Jag har även gjort så att det står ett namn över meddelandena och gjort sår de står "Me" över sig själv. Har även fixat en module för escape koden som jag även har gjort nyligen. Jag har även gjort så att det finns en flera till flera i databasen när jag gjorde en chattgrupp där flera användare kan skriva.
+## Vad var svårt? / Vad hade jag problem med?
+Det svåraste av allt jag stötte på var när jag skulle fixa så att det stod ett namn över den som hade skrivit meddelandet. Detta var svårt då jag var tvungen att sätta mig in i den extremt röriga message koden jag själv hade skrivit. Tog väldigt lång tid och jag har lärt mig en läxa när det kommer till att skriva rörig kod.
+## Vad ska jag göra nästa gång?
+Blir ingen nästa gång men i framtiden ska jag tänka på att skriva mindre röriga koder som är lättare att läsa.
