@@ -23,3 +23,11 @@ Jag har gjort extremt mycket saker sen jag dokumentera sist då jag var väldigt
 Det svåraste av allt jag stötte på var när jag skulle fixa så att det stod ett namn över den som hade skrivit meddelandet. Detta var svårt då jag var tvungen att sätta mig in i den extremt röriga message koden jag själv hade skrivit. Tog väldigt lång tid och jag har lärt mig en läxa när det kommer till att skriva rörig kod.
 ## Vad ska jag göra nästa gång?
 Blir ingen nästa gång men i framtiden ska jag tänka på att skriva mindre röriga koder som är lättare att läsa.
+
+## 24/5
+## Vad har jag gjort?
+Idag har jag fixat till all modules till sidan så att alla mina databas kallelser ligger i modules nu.
+## Vad var svårt? / Vad hade jag problem med?
+Det var lite svårt att fixa så att error meddelandena funkade när jag gjorde detta men det var inte heller jätte svårt. Allt var ganska lätt bara att det tog en del tid.
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag fixa all min dokumentation.
